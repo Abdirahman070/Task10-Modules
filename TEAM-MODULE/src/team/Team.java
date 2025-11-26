@@ -5,8 +5,9 @@ public class Team {
     int age;
 
 
-    public Team(String teamName) {
+    public Team(String teamName, int age) {
         this.teamName = teamName;
+        this.age = age;
     }
 
 
